@@ -109,3 +109,4 @@ Adding new faces is simple:
 *   **Exit**: Click on the video feed window and press **`q`** to safely release the camera and close the TTS engine.
 *   **FPS Optimization**: Face recognition is computationally heavy. To maximize performance, `main.py` is configured to run face detection once every 3 frames instead of every frame, using cached coordinates in between. You can adjust this by changing the `face_check_interval` variable in `main.py`.
 *   **Speech Cooldown**: Objects and names are spoken once every 10 seconds. You can adjust this by changing `SPEECH_COOLDOWN` at the top of `main.py`.
+
