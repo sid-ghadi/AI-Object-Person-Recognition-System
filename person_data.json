@@ -1,0 +1,17 @@
+{
+  "elon_musk.jpg": {
+    "name": "Elon Musk",
+    "age": 52,
+    "role": "Tech Entrepreneur"
+  },
+  "ghadi.png": {
+    "name": "Ghadi",
+    "age": 25,
+    "role": "Workstation User"
+  },
+  "siddhesh.jpg": {
+    "name": "Siddhesh Ghadi",
+    "age": 21,
+    "role": "Electronics Engineering Student"
+  }
+}
