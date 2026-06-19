@@ -5,3 +5,5 @@ face-recognition
 ultralytics
 pyttsx3
 pywin32
+fastapi
+uvicorn
