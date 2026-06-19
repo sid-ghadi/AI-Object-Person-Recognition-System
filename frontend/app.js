@@ -138,9 +138,7 @@ async function toggleScanner() {
 
 async function startScanner() {
     if (!backendOnline) {
-        alert("Warning: Backend is offline. Please make sure your FastAPI app is running before initializing scanner.");
-        addLogEntry('[SYSTEM] Start scanner cancelled: Backend is offline.', 'system');
-        return;
+        addLogEntry('[SYSTEM] Warning: Backend is offline. Camera will initialize but detection will fail until FastAPI is running.', 'system');
     }
     
     addLogEntry('[SYSTEM] Initializing camera...', 'system');
